@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Cards</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Subscription Plans</h1>
+        <p>Choose the perfect plan for your creative journey.</p>
+
+        <div class="billing">
+            <span id="monthlyText" class="active">Monthly</span>
+
+            <label class="toggle">
+                <input type="checkbox" id="billingToggle">
+                <span class="toggle-slider"></span>
+            </label>
+
+            <span id="annualText">Annual</span>
+        </div>
+
+        <div class="pricing-container">
+
+            <div class="card">
+                <div class="card-icon">🔥</div>
+                <h2>Basic</h2>
+                <p>Perfect for beginners and creators.</p>
+
+                <h3>₹<span class="price"
+                    data-monthly="499"
+                    data-yearly="4999">499</span>
+                    <small>/month</small>
+                </h3>
+
+                <ul>
+                    <li>Monthly Creative Challenges</li>
+                    <li>Networking Opportunities</li>
+                    <li>Weekly Inspiration Digest</li>
+                    <li>Private Mastermind Groups</li>
+                </ul>
+
+                <button>Get Started</button>
+            </div>
+
+            <div class="card featured">
+                <div class="crown">👑</div>
+                <div class="card-icon">⚡</div>
+                <h2>Pro</h2>
+                <p>Perfect for professionals and creators.</p>
+
+                <h3>₹<span class="price"
+                    data-monthly="999"
+                    data-yearly="9999">999</span>
+                    <small>/month</small>
+                </h3>
+
+                <ul>
+                    <li>Monthly Creative Challenges</li>
+                    <li>Networking Opportunities</li>
+                    <li>Weekly Inspiration Digest</li>
+                    <li>Private Mastermind Groups</li>
+                </ul>
+
+                <button>Get Started</button>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">💎</div>
+                <h2>Promax</h2>
+                <p>Perfect for businesses and teams.</p>
+
+                <h3>₹<span class="price"
+                    data-monthly="1999"
+                    data-yearly="19999">1999</span>
+                    <small>/month</small>
+                </h3>
+
+                <ul>
+                    <li>Monthly Creative Challenges</li>
+                    <li>Networking Opportunities</li>
+                    <li>Weekly Inspiration Digest</li>
+                    <li>Private Mastermind Groups</li>
+                </ul>
+
+                <button>Get Started</button>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
